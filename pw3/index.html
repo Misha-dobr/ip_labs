@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia — Сайт компанії</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Головна навігація">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home" class="section">
+            <h1>Ласкаво просимо до World Trivia</h1>
+            <p>World Trivia — це інтерактивна платформа для любителів вікторин, цікавих фактів та інтелектуальних викликів з усього світу. Перевірте свої знання в різних категоріях, змагайтеся з іншими гравцями та щодня відкривайте щось нове!</p>
+        </section>
+
+        <!-- Trivia -->
+        <section id="trivia" class="section">
+            <h2>Цікаві факти (Trivia)</h2>
+
+            <article class="trivia-item">
+                <img src="https://picsum.photos/300/200?random=10" alt="Космос та зорі">
+                <div>
+                    <h3>Один день на Венері довший за рік</h3>
+                    <p>Венера обертається навколо своєї осі настільки повільно, що одна венеріанська доба триває приблизно 243 земних дні, тоді як рік — лише 225 земних днів.</p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="https://picsum.photos/300/200?random=11" alt="Океан та природа">
+                <div>
+                    <h3>Мед ніколи не псується</h3>
+                    <p>Археологи знаходили горщики з медом у стародавніх єгипетських гробницях, вік яких перевищує 3000 років, і цей мед все ще залишався придатним до споживання.</p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="https://picsum.photos/300/200?random=12" alt="Географія світу">
+                <div>
+                    <h3>У восьминога три серця</h3>
+                    <p>Два серця перекачують кров до зябер, а третє — до решти тіла. Крім того, кров восьминога має блакитний колір через вміст міді.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Categories -->
+        <section id="categories" class="section">
+            <h2>Категорії вікторин</h2>
+            <ul class="categories-list">
+                <li><a href="#trivia">Історія</a></li>
+                <li><a href="#trivia">Наука</a></li>
+                <li><a href="#trivia">Географія</a></li>
+                <li><a href="#trivia">Кіно та музика</a></li>
+                <li><a href="#trivia">Спорт</a></li>
+                <li><a href="#trivia">Технології</a></li>
+            </ul>
+        </section>
+
+        <!-- Scores -->
+        <section id="scores" class="section">
+            <h2>Таблиця результатів (Scores)</h2>
+            <table class="scores-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Name</th>
+                        <th>Score</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Олександр К.</td>
+                        <td>9850</td>
+                        <td>Україна</td>
+                        <td>Наука</td>
+                        <td>2026-12-20</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Anna M.</td>
+                        <td>9420</td>
+                        <td>Польща</td>
+                        <td>Історія</td>
+                        <td>2026-12-19</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>John D.</td>
+                        <td>9100</td>
+                        <td>Велика Британія</td>
+                        <td>Географія</td>
+                        <td>2026-12-18</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Марія П.</td>
+                        <td>8890</td>
+                        <td>Україна</td>
+                        <td>Технології</td>
+                        <td>2026-12-17</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Lukas S.</td>
+                        <td>8650</td>
+                        <td>Німеччина</td>
+                        <td>Спорт</td>
+                        <td>2026-12-16</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Subscribe -->
+        <section id="subscribe" class="section">
+            <h2>Підписка</h2>
+            <p>Отримуйте щоденну головоломку прямо на вашу пошту!</p>
+            <button type="button" class="subscribe-btn" aria-label="Підписатися на Puzzle of the Day">
+                Puzzle of the Day
+            </button>
+            <span class="sr-only">Натисніть кнопку, щоб оформити підписку на щоденну головоломку.</span>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <h2>Зворотний зв'язок (Contact)</h2>
+            <p>Маєте запитання або пропозиції щодо нових питань? Напишіть нам!</p>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Ім'я:</label>
+                <input type="text" id="name" name="name" placeholder="Введіть ваше ім'я" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Ваше повідомлення..." required></textarea>
+
+                <button type="submit" class="submit-btn">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. Усі права захищено. | <a href="../index.html">Назад на головну курсу</a></p>
+    </footer>
+
+</body>
+</html>
